@@ -1,5 +1,7 @@
 # Strava Gateway for Home Assistant
 
+<img src="https://raw.githubusercontent.com/MrCodeEU/ha-strava-gateway/main/custom_components/strava_gateway/brand/icon.png" alt="" width="96">
+
 Your Strava activities and totals as sensors, without a Strava API
 subscription. The data comes from your own
 [strava-gateway](https://github.com/MrCodeEU/glucava/blob/main/docs/GATEWAY.md),
