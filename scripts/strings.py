@@ -43,14 +43,14 @@ strings = {
                 "title": "Connect to strava-gateway",
                 "data": {"url": "Address"} | token,
                 "data_description": {
-                    "url": "The address of the gateway's web page, such as https://strava.example.org."
+                    "url": "The address you open the gateway's web page at, starting with http or https."
                 }
                 | token_help,
             },
             "reauth_confirm": {"title": "New token", "data": token, "data_description": token_help},
         },
         "error": {
-            "invalid_url": "Enter an address that starts with http:// or https://.",
+            "invalid_url": "Enter an address that starts with http or https.",
             "invalid_auth": "The gateway does not accept this token.",
             "cannot_connect": "No gateway answers at this address. A login page in front of it must let /api/v3/ through.",
         },
