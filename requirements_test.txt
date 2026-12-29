@@ -1,0 +1,4 @@
+pytest-homeassistant-custom-component==0.13.375
+# Home Assistant pins this; the test plugin does not.
+habluetooth==7.1.2
+ruff

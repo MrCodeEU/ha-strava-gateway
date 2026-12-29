@@ -1,0 +1,180 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to strava-gateway",
+        "data": {
+          "url": "Address",
+          "token": "Read token"
+        },
+        "data_description": {
+          "url": "The address of the gateway's web page, such as https://strava.example.org.",
+          "token": "Create it on the gateway's Tokens page. Leave write access off."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New token",
+        "data": {
+          "token": "Read token"
+        },
+        "data_description": {
+          "token": "Create it on the gateway's Tokens page. Leave write access off."
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter an address that starts with http:// or https://.",
+      "invalid_auth": "The gateway does not accept this token.",
+      "cannot_connect": "No gateway answers at this address. A login page in front of it must let /api/v3/ through."
+    },
+    "abort": {
+      "already_configured": "This gateway is already set up.",
+      "reauth_successful": "The new token works."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_activity": {
+        "name": "Latest activity"
+      },
+      "latest_sport": {
+        "name": "Latest {sport}"
+      },
+      "latest_start": {
+        "name": "Latest activity start"
+      },
+      "latest_distance": {
+        "name": "Latest activity distance"
+      },
+      "latest_moving_time": {
+        "name": "Latest activity moving time"
+      },
+      "latest_elevation_gain": {
+        "name": "Latest activity elevation gain"
+      },
+      "latest_average_speed": {
+        "name": "Latest activity average speed"
+      },
+      "latest_average_heartrate": {
+        "name": "Latest activity average heart rate"
+      },
+      "latest_max_heartrate": {
+        "name": "Latest activity maximum heart rate"
+      },
+      "latest_average_power": {
+        "name": "Latest activity average power"
+      },
+      "latest_kudos": {
+        "name": "Latest activity kudos"
+      },
+      "recent_ride_activities": {
+        "name": "Last 4 weeks ride count"
+      },
+      "recent_ride_distance": {
+        "name": "Last 4 weeks ride distance"
+      },
+      "recent_ride_moving_time": {
+        "name": "Last 4 weeks ride moving time"
+      },
+      "recent_ride_elevation_gain": {
+        "name": "Last 4 weeks ride elevation gain"
+      },
+      "recent_run_activities": {
+        "name": "Last 4 weeks run count"
+      },
+      "recent_run_distance": {
+        "name": "Last 4 weeks run distance"
+      },
+      "recent_run_moving_time": {
+        "name": "Last 4 weeks run moving time"
+      },
+      "recent_run_elevation_gain": {
+        "name": "Last 4 weeks run elevation gain"
+      },
+      "recent_swim_activities": {
+        "name": "Last 4 weeks swim count"
+      },
+      "recent_swim_distance": {
+        "name": "Last 4 weeks swim distance"
+      },
+      "recent_swim_moving_time": {
+        "name": "Last 4 weeks swim moving time"
+      },
+      "recent_swim_elevation_gain": {
+        "name": "Last 4 weeks swim elevation gain"
+      },
+      "ytd_ride_activities": {
+        "name": "This year ride count"
+      },
+      "ytd_ride_distance": {
+        "name": "This year ride distance"
+      },
+      "ytd_ride_moving_time": {
+        "name": "This year ride moving time"
+      },
+      "ytd_ride_elevation_gain": {
+        "name": "This year ride elevation gain"
+      },
+      "ytd_run_activities": {
+        "name": "This year run count"
+      },
+      "ytd_run_distance": {
+        "name": "This year run distance"
+      },
+      "ytd_run_moving_time": {
+        "name": "This year run moving time"
+      },
+      "ytd_run_elevation_gain": {
+        "name": "This year run elevation gain"
+      },
+      "ytd_swim_activities": {
+        "name": "This year swim count"
+      },
+      "ytd_swim_distance": {
+        "name": "This year swim distance"
+      },
+      "ytd_swim_moving_time": {
+        "name": "This year swim moving time"
+      },
+      "ytd_swim_elevation_gain": {
+        "name": "This year swim elevation gain"
+      },
+      "all_ride_activities": {
+        "name": "All time ride count"
+      },
+      "all_ride_distance": {
+        "name": "All time ride distance"
+      },
+      "all_ride_moving_time": {
+        "name": "All time ride moving time"
+      },
+      "all_ride_elevation_gain": {
+        "name": "All time ride elevation gain"
+      },
+      "all_run_activities": {
+        "name": "All time run count"
+      },
+      "all_run_distance": {
+        "name": "All time run distance"
+      },
+      "all_run_moving_time": {
+        "name": "All time run moving time"
+      },
+      "all_run_elevation_gain": {
+        "name": "All time run elevation gain"
+      },
+      "all_swim_activities": {
+        "name": "All time swim count"
+      },
+      "all_swim_distance": {
+        "name": "All time swim distance"
+      },
+      "all_swim_moving_time": {
+        "name": "All time swim moving time"
+      },
+      "all_swim_elevation_gain": {
+        "name": "All time swim elevation gain"
+      }
+    }
+  }
+}

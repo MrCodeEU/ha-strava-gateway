@@ -1,0 +1,12 @@
+{
+  "domain": "strava_gateway",
+  "name": "Strava Gateway",
+  "codeowners": ["@MrCodeEU"],
+  "config_flow": true,
+  "documentation": "https://github.com/MrCodeEU/ha-strava-gateway",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/MrCodeEU/ha-strava-gateway/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
